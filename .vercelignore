@@ -1,0 +1,8 @@
+node_modules
+dist
+.git
+.vercel
+.env*.local
+*.log
+tmp/
+public/models/env/sanctuary_oak.glb

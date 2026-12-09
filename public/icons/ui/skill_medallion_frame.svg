@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="512" height="512">
+  <defs>
+    <!-- Sculpted 3D Antique Burnished Gold-Bronze Metallic Gradients -->
+    <linearGradient id="goldMain" x1="12%" y1="10%" x2="88%" y2="90%">
+      <stop offset="0%" stop-color="#f7df94"/>
+      <stop offset="22%" stop-color="#d89d3e"/>
+      <stop offset="48%" stop-color="#a56a21"/>
+      <stop offset="72%" stop-color="#e1b157"/>
+      <stop offset="90%" stop-color="#8b5317"/>
+      <stop offset="100%" stop-color="#5d340d"/>
+    </linearGradient>
+    <linearGradient id="goldBevelOuter" x1="8%" y1="8%" x2="92%" y2="92%">
+      <stop offset="0%" stop-color="#fff2bd"/>
+      <stop offset="35%" stop-color="#d5993b"/>
+      <stop offset="70%" stop-color="#6b3e11"/>
+      <stop offset="100%" stop-color="#b97d29"/>
+    </linearGradient>
+    <linearGradient id="goldBevelInner" x1="90%" y1="90%" x2="10%" y2="10%">
+      <stop offset="0%" stop-color="#fce59e"/>
+      <stop offset="40%" stop-color="#b77926"/>
+      <stop offset="78%" stop-color="#4e2a0a"/>
+      <stop offset="100%" stop-color="#8b5518"/>
+    </linearGradient>
+    <linearGradient id="leafBright" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9be33e"/>
+      <stop offset="48%" stop-color="#569c1c"/>
+      <stop offset="100%" stop-color="#27560c"/>
+    </linearGradient>
+    <linearGradient id="leafDeep" x1="15%" y1="5%" x2="85%" y2="95%">
+      <stop offset="0%" stop-color="#7ec72e"/>
+      <stop offset="55%" stop-color="#3e7c14"/>
+      <stop offset="100%" stop-color="#1b3f08"/>
+    </linearGradient>
+    <filter id="leafShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="1.5" dy="2.5" stdDeviation="2.2" flood-color="#140b03" flood-opacity="0.72"/>
+    </filter>
+    <filter id="ringShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="3" stdDeviation="3.2" flood-color="#090604" flood-opacity="0.78"/>
+    </filter>
+    <path id="runeTrack" d="M 100,26 A 74,74 0 1,1 99.9,26 Z"/>
+  </defs>
+
+  <!-- 1. Main Sculpted Burnished Bronze-Gold Medallion Ring (Transparent Center Hole!) -->
+  <g filter="url(#ringShadow)">
+    <!-- Outer dark bronze edge -->
+    <circle cx="100" cy="100" r="83.2" fill="none" stroke="#361c07" stroke-width="3.2"/>
+    <!-- Primary beveled gold ring body -->
+    <circle cx="100" cy="100" r="74" fill="none" stroke="url(#goldMain)" stroke-width="17.2"/>
+    <!-- Outer raised chamfer highlight -->
+    <circle cx="100" cy="100" r="81.4" fill="none" stroke="url(#goldBevelOuter)" stroke-width="2.6"/>
+    <!-- Subtle middle recessed track for runes -->
+    <circle cx="100" cy="100" r="74" fill="none" stroke="#4a2809" stroke-width="11.2" opacity="0.22"/>
+    <!-- Inner raised lip & recessed shadow ring -->
+    <circle cx="100" cy="100" r="66.6" fill="none" stroke="url(#goldBevelInner)" stroke-width="3.0"/>
+    <circle cx="100" cy="100" r="64.8" fill="none" stroke="#291405" stroke-width="2.2"/>
+    <!-- Specular crescent glint top-left & bottom-right -->
+    <path d="M 45,52 A 76,76 0 0,1 132,31" fill="none" stroke="#fff7cf" stroke-width="2.2" stroke-linecap="round" opacity="0.72"/>
+    <path d="M 157,145 A 76,76 0 0,1 74,171" fill="none" stroke="#fce29c" stroke-width="1.6" stroke-linecap="round" opacity="0.45"/>
+  </g>
+
+  <!-- 2. Chiseled Arcane Runes Engraved Around the Gold Bezel -->
+  <g font-family="serif" font-size="8.6" font-weight="700" letter-spacing="5.8">
+    <text fill="#fce6a4" opacity="0.42" dy="3.6" dx="0.5">
+      <textPath href="#runeTrack" startOffset="1%">ᚠ ᚢ ᚦ ᚨ ᚱ ᚲ ᚷ ᚹ ᚺ ᚾ ᛁ ᛃ ᛇ ᛈ ᛉ ᛊ ᛏ ᛒ ᛖ ᛗ ᛚ ᛜ ᛞ ᛟ ᚠ ᚢ ᚦ ᚨ ᚱ ᚲ</textPath>
+    </text>
+    <text fill="#4e2908" opacity="0.78" dy="3.0">
+      <textPath href="#runeTrack" startOffset="1%">ᚠ ᚢ ᚦ ᚨ ᚱ ᚲ ᚷ ᚹ ᚺ ᚾ ᛁ ᛃ ᛇ ᛈ ᛉ ᛊ ᛏ ᛒ ᛖ ᛗ ᛚ ᛜ ᛞ ᛟ ᚠ ᚢ ᚦ ᚨ ᚱ ᚲ</textPath>
+    </text>
+  </g>
+
+  <!-- 3. Hand-Shaded Wrapping Emerald Ivy Vines & Pointed Leaves (Matching Gambar 1 Composition!) -->
+  <!-- Top-Right Curling Vine & Leaves -->
+  <g filter="url(#leafShadow)">
+    <path d="M 119,21 C 137,25 151,38 160,55 C 168,70 163,83 157,91" fill="none" stroke="#2c5f11" stroke-width="4.2" stroke-linecap="round"/>
+    <path d="M 120,21 C 138,26 151,38 159,55 C 166,69 162,82 157,90" fill="none" stroke="#76be2b" stroke-width="1.8" stroke-linecap="round"/>
+    <!-- Leaf cluster at ~1 o'clock -->
+    <g transform="translate(131,26) rotate(-52)">
+      <path d="M 0,0 C -8,-7 -10,-20 0,-29 C 10,-20 8,-7 0,0 Z" fill="url(#leafBright)" stroke="#1e4409" stroke-width="1.3"/>
+      <path d="M 0,-2 L 0,-23" stroke="#b9f365" stroke-width="1.1" opacity="0.7"/>
+    </g>
+    <g transform="translate(137,29) rotate(12)">
+      <path d="M 0,0 C -7,-6 -8,-16 0,-24 C 8,-16 7,-6 0,0 Z" fill="url(#leafDeep)" stroke="#1a3b08" stroke-width="1.2"/>
+      <path d="M 0,-2 L 0,-19" stroke="#a2e64d" stroke-width="1.0" opacity="0.65"/>
+    </g>
+    <!-- Leaf extending out at ~2 o'clock -->
+    <g transform="translate(155,49) rotate(48)">
+      <path d="M 0,0 C -8,-7 -9,-19 0,-27 C 9,-19 8,-7 0,0 Z" fill="url(#leafBright)" stroke="#1e4409" stroke-width="1.3"/>
+      <path d="M 0,-2 L 0,-22" stroke="#b9f365" stroke-width="1.1" opacity="0.72"/>
+    </g>
+    <g transform="translate(161,72) rotate(96)">
+      <path d="M 0,0 C -6,-5 -7,-14 0,-20 C 7,-14 6,-5 0,0 Z" fill="url(#leafDeep)" stroke="#1a3b08" stroke-width="1.2"/>
+    </g>
+  </g>
+
+  <!-- Bottom-Right Wrapping Vine & Tri-Leaf Spray -->
+  <g filter="url(#leafShadow)">
+    <path d="M 164,132 C 158,150 145,164 126,173" fill="none" stroke="#2c5f11" stroke-width="4.0" stroke-linecap="round"/>
+    <path d="M 163,133 C 157,150 144,164 127,172" fill="none" stroke="#76be2b" stroke-width="1.7" stroke-linecap="round"/>
+    <g transform="translate(159,144) rotate(108)">
+      <path d="M 0,0 C -7,-6 -8,-17 0,-24 C 8,-17 7,-6 0,0 Z" fill="url(#leafBright)" stroke="#1e4409" stroke-width="1.2"/>
+      <path d="M 0,-2 L 0,-19" stroke="#b9f365" stroke-width="1.0" opacity="0.7"/>
+    </g>
+    <g transform="translate(148,158) rotate(148)">
+      <path d="M 0,0 C -8,-7 -10,-20 0,-29 C 10,-20 8,-7 0,0 Z" fill="url(#leafBright)" stroke="#1e4409" stroke-width="1.3"/>
+      <path d="M 0,-2 L 0,-24" stroke="#b9f365" stroke-width="1.1" opacity="0.72"/>
+    </g>
+    <g transform="translate(137,165) rotate(192)">
+      <path d="M 0,0 C -7,-6 -8,-17 0,-25 C 8,-17 7,-6 0,0 Z" fill="url(#leafDeep)" stroke="#1a3b08" stroke-width="1.2"/>
+      <path d="M 0,-2 L 0,-20" stroke="#9fe24a" stroke-width="1.0" opacity="0.65"/>
+    </g>
+  </g>
+
+  <!-- Bottom-Left Subtle Twin Leaves Accent -->
+  <g filter="url(#leafShadow)">
+    <path d="M 41,148 C 46,158 55,165 66,170" fill="none" stroke="#2c5f11" stroke-width="3.4" stroke-linecap="round"/>
+    <g transform="translate(46,153) rotate(-132)">
+      <path d="M 0,0 C -7,-6 -8,-17 0,-25 C 8,-17 7,-6 0,0 Z" fill="url(#leafBright)" stroke="#1e4409" stroke-width="1.2"/>
+      <path d="M 0,-2 L 0,-20" stroke="#b9f365" stroke-width="1.0" opacity="0.7"/>
+    </g>
+    <g transform="translate(56,162) rotate(-172)">
+      <path d="M 0,0 C -6,-5 -7,-14 0,-21 C 7,-14 6,-5 0,0 Z" fill="url(#leafDeep)" stroke="#1a3b08" stroke-width="1.2"/>
+      <path d="M 0,-2 L 0,-16" stroke="#9fe24a" stroke-width="0.9" opacity="0.65"/>
+    </g>
+  </g>
+</svg>
